@@ -1,0 +1,50 @@
+{
+  "symbol": "BTCUSDT",
+  "base": "BTC",
+  "price": 49414.98,
+  "change_pct_24h": 0.013,
+  "quote_volume_usd": 788482341.6451305,
+  "high_24h": 50299.0,
+  "low_24h": 48688.0,
+  "amplitude_pct": 3.308823529411765,
+  "ema20_1h": 49356.435207030525,
+  "ema60_1h": 49066.6873314769,
+  "support": 49248.863333333335,
+  "resistance": 50221.225,
+  "support_next": 48782.253333333334,
+  "breakdown_target": 48276.50166666667,
+  "reward_risk": {
+    "long": 4.85348650546796,
+    "short": 0.20603745346224728,
+    "distance_to_support_pct": 0.33616661722147534,
+    "distance_to_resistance_pct": 1.6315801402732435
+  },
+  "funding_rate": 2.254e-05,
+  "funding_rate_pct": 0.002254,
+  "funding": {
+    "key": "below_baseline",
+    "label": "Below baseline",
+    "description": "Below the +0.0100% baseline but still positive; positioning leans slightly defensive without shorts paying yet.",
+    "baseline_pct": 0.01
+  },
+  "open_interest": 117019.931,
+  "oi_change_24h_pct": 0.3278312063249805,
+  "setup": {
+    "score": 91.87,
+    "grade": "favourable_geometry",
+    "breakdown": {
+      "location": 24.87,
+      "reward_risk": 30.0,
+      "funding": 12.0,
+      "open_interest": 15.0,
+      "trend": 10.0
+    }
+  },
+  "notes": [],
+  "sources": {
+    "ticker_klines": "data-api.binance.vision /api/v3 (24hr ticker, 1h klines)",
+    "funding": "www.binance.com/fapi/v1/premiumIndex",
+    "open_interest": "www.binance.com/fapi/v1/openInterest",
+    "oi_history": "www.binance.com/futures/data/openInterestHist (1h x25)"
+  }
+}

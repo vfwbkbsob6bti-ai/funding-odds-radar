@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "funding-odds-radar"
+version = "0.1.0"
+description = "Funding-rate positioning, support/resistance geometry and a transparent setup score for Binance USDT pairs — public data only, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["crypto", "binance", "funding-rate", "open-interest", "market-data", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+funding-odds-radar = "funding_odds_radar.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/vfwbkbsob6bti-ai/funding-odds-radar"
+Repository = "https://github.com/vfwbkbsob6bti-ai/funding-odds-radar"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
